@@ -1,0 +1,13 @@
+// File: Code.gs
+
+function doGet() {
+  //  HTML  'Index' 
+  return HtmlService.createTemplateFromFile('Index').evaluate()
+    .setTitle('Mobile Recommender App')
+    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+}
+
+// ฟังก์ชันสำหรับเรียกใช้ Include HTML (เช่น Headers หรือ Footers)
+function include(filename) {
+  return HtmlService.createHtmlOutputFromFile(filename).getContent();
+}
